@@ -508,6 +508,12 @@ a.pill{text-decoration:none;display:inline-flex;align-items:center;justify-conte
 @media(min-width:761px){#packs .lead{max-width:none}}
 .packs .pack .inc{margin-top:4px}
 @media(min-width:761px) and (max-width:899px){.packs:not(.two){grid-template-columns:minmax(0,1fr)!important}.hero2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center;padding:36px 24px;background:none}.hero2-wrap .hero2>img{grid-column:2;grid-row:1;width:100%!important;margin:0!important;object-position:50% 58%}.hero2 .hc{grid-column:1;grid-row:1;display:block!important;padding:0!important}.hero2 .hc h1{font-size:42px;margin:14px 0 16px}}
+.hv{position:relative;overflow:hidden;background:#574330}.hero2 .hv img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 50%;border-radius:0}
+.evph.bv img{height:clamp(240px,50vw,700px);object-position:50% 58%}
+.hero2 .hc .top{display:none}
+@media(max-width:760px){.hv{aspect-ratio:5/4;border-radius:0 0 18px 18px}}
+@media(min-width:761px) and (max-width:999px){.hero2-wrap .hero2{display:block;padding:0;max-width:none}.hero2 .hv{aspect-ratio:16/9}.hero2-wrap .hero2 .hc{display:grid!important;grid-template-columns:1fr 1fr;gap:28px;padding:32px 24px 40px!important;align-items:start}.hero2 .hc h1{margin:0!important}}
+@media(min-width:1000px){.hero2-wrap .hero2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,60vw);gap:clamp(24px,3.5vw,56px);align-items:center;max-width:none;margin:0;padding:0 0 0 max(24px,calc((100vw - 1080px)/2));background:none;min-height:min(640px,78svh)}.hero2 .hv{grid-column:2;grid-row:1;align-self:stretch;min-height:460px}.hero2 .hv img{position:absolute;inset:0}.hero2 .hc{grid-column:1;grid-row:1;display:block!important;padding:36px 0!important;max-width:none}.hero2 .hc h1{font-size:clamp(36px,4vw,60px)}}
 h1,h2,h3{text-wrap:balance}.lead,.sub,.inc{text-wrap:pretty}
 </style>
 </head><body><a class="skip" href="#main"><span data-es>Ir al contenido</span></a>
@@ -516,7 +522,7 @@ h1,h2,h3{text-wrap:balance}.lead,.sub,.inc{text-wrap:pretty}
 <ul id="navl"><li><a href="#packs">Packs</a></li><li><a href="#carta"><span data-es>Carta</span></a></li><li><a href="#togo">To go</a></li><li><a href="#presupuesto"><span data-es>Presupuesto</span></a></li><li><a href="#historia"><span data-es>Historia</span></a></li><li><a href="/pro/?l=es">Concierges</a></li></ul>
 <div class="tools"><button class="pill" id="mnu" type="button" aria-expanded="false" aria-controls="navl"><span data-es>Menú</span></button><a class="pill" id="lang" href="en/" hreflang="en" lang="en" aria-label="English">EN</a></div>
 </div></nav>
-<main id="main" tabindex="-1"><div class="hero2-wrap"><header class="hero2" id="top"><img alt="Cinco bebidas de Wellness Lab frente al mar: flat white, café para llevar, matcha con hielo, zumo de naranja y zumo de remolacha" src="img/portada-2.webp" srcset="img/portada-2-800.webp 800w, img/portada-2-1200.webp 1200w, img/portada-2.webp 1800w" sizes="(max-width:820px) 100vw, 600px" width="1800" height="1800" fetchpriority="high"><div class="sh"></div><div class="w hc">
+<main id="main" tabindex="-1"><div class="hero2-wrap"><header class="hero2" id="top"><div class="hv"><img alt="El montaje de Wellness Lab en un evento en Ibiza, con matcha con hielo, zumo de naranja, fruta fresca y cafetera" src="img/portada-lab.webp" srcset="img/portada-lab-1000.webp 1000w, img/portada-lab-1600.webp 1600w, img/portada-lab.webp 2560w" sizes="(max-width:760px) 145vw, (max-width:999px) 100vw, 75vw" width="2560" height="1440" fetchpriority="high"></div><div class="sh"></div><div class="w hc">
 <p class="top">connect · recover · refuel</p>
 <h1><span data-es>Bebidas que sientan bien, en tu evento.</span></h1>
 <div class="hr"><p class="sub"><span data-es>Café de especialidad, matcha ceremonial, zumos y batidos de proteína, hechos al momento. Montamos y servimos en tu boda, villa o barco, por toda Ibiza.</span></p>
@@ -609,7 +615,7 @@ h1,h2,h3{text-wrap:balance}.lead,.sub,.inc{text-wrap:pretty}
 <h2><span data-es>Tu precio, en 2 minutos.</span></h2>
 <ol class="steps"><li><b><span data-es>Elige</span></b><span data-es>Tu pack, cuántos sois y la fecha. Ves el precio al momento.</span></li><li><b><span data-es>Reserva</span></b><span data-es>Te respondemos en 2 horas. Guardas la fecha con el 50 %.</span></li><li><b><span data-es>Disfruta</span></b><span data-es>Llegamos, montamos y servimos. Tú no haces nada.</span></li></ol>
 <div class="qcta"><a class="btn" href="#presupuesto"><span data-es>Calcular mi precio</span></a><a class="btn o" href="https://wa.me/34614202530?text=Hola%20Wellness%20Lab%2C%20prefiero%20que%20lo%20organic%C3%A9is%20vosotros.%20D%C3%ADa%2C%20lugar%20y%20personas%3A%20" target="_blank" rel="noopener"><span data-es>Organizadlo por mí</span></a></div></div></section>
-<figure class="evph"><img loading="lazy" alt="Montaje de Wellness Lab en un evento al aire libre en Ibiza" src="img/montaje.webp?v=3" srcset="img/montaje-1280.webp 1280w, img/montaje.webp?v=3 2560w" sizes="100vw" width="2560" height="1440"></figure>
+<figure class="evph bv"><img loading="lazy" alt="Cinco bebidas de Wellness Lab frente al mar: flat white, café para llevar, matcha con hielo, zumo de naranja y zumo de remolacha" src="img/portada-2.webp" srcset="img/portada-2-800.webp 800w, img/portada-2-1200.webp 1200w, img/portada-2.webp 1800w" sizes="100vw" width="1800" height="1800"></figure>
 <section class="togo" id="togo"><div class="w tg-w"><div>
 <h2><span data-es>Wellness Lab to go.</span></h2>
 <p class="lead"><span data-es>¿Sin evento? Te llevamos solo las bebidas. Pide antes de las 18:00 y mañana por la mañana las tienes, bien frías.</span></p>
